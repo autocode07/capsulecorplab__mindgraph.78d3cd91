@@ -125,7 +125,8 @@ class Node(object):
     @name.setter
     def name(self, name: str) -> None:
         """ name setter """
-        self._name = name
+        """TODO: Implement this function"""
+        pass
 
     @property
     def threads(self) -> List["Node"]:
