@@ -64,15 +64,15 @@ class Node(object):
                     map(functools.partial(node.custom_repr, depth=depth + 1),
                         node.threads))
             elif depth == 1:
-                return '- ' + node.name + ":\n" + '\n'.join(
-                    map(functools.partial(node.custom_repr, depth=depth + 1),
-                        node.threads))
-            else:
                 return "    " * (depth - 1) + "- {}".format(node.name) + \
                        ":\n" + '\n'.join(map(
                                          functools.partial(node.custom_repr,
                                                            depth=depth + 1),
                                          node.threads))
+            else:
+                return '- ' + node.name + ":\n" + '\n'.join(
+                    map(functools.partial(node.custom_repr, depth=depth + 1),
+                        node.threads))
         return "    " * (depth - 1) + "- {}".format(node.name)
 
     def _postorder(self,
