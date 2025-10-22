@@ -120,7 +120,8 @@ class Node(object):
     @property
     def name(self) -> str:
         """ name getter """
-        return self._name
+        """TODO: Implement this function"""
+        pass
 
     @name.setter
     def name(self, name: str) -> None:
