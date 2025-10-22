@@ -157,9 +157,3 @@ class Graph(Node):
 
 def read_yaml(filename: str = "") -> Graph:
     """ Load a Graph from a yaml file """
-    with open(filename, 'r') as f:
-        rv = load(f.read())
-        if type(rv) is Graph:
-            return rv
-        else:
-            raise TypeError(type(rv))
