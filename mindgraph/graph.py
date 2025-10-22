@@ -6,7 +6,7 @@ from typing import (Any, Callable, Generator, Iterator, List, Optional, Set,
 from yaml import dump, load
 
 
-class Node(object):
+class Node():
     """node class"""
 
     def __init__(self, name: str = '', weight: int = 1) -> None:
