@@ -149,10 +149,12 @@ class Graph(Node):
     def __init__(self, name=None) -> None:
         Node.__init__(self, name)
 
-    def to_yaml(self, filename=None) -> None:
+    def to_yaml(self, filename=None) ->None:
         """ Write this Graph to a yaml file """
-        with open(filename, 'w') as f:
-            f.write(dump(self))
+        if filename is not None:
+            with open(filename, 'w') as f:
+                yaml_content = dump(load(str(self.__repr__())), default_flow_style=False)
+                f.write(yaml_content)
 
 
 def read_yaml(filename: str = "") -> Graph:
