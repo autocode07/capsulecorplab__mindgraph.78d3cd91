@@ -19,14 +19,12 @@ class Node(object):
         else:
             raise TypeError
 
-    def append(self, newnode) -> "Node":
+    def append(self, newnode) ->'Node':
         """ Creates a new Node and appends it to threads """
-        if type(newnode) is str:
-            newnode = Node(newnode)
-        elif type(newnode) is not Node:
-            raise TypeError
+        if not hasattr(self, '_threads'):
+            self._threads = []
         self._threads.append(newnode)
-        return newnode
+        return self
 
     def pop(self, index: int) -> "Node":
         """ Pops the Node from threads[index] """
