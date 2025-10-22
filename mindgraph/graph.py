@@ -88,12 +88,6 @@ class Node(object):
         if node_key is not None:
             children = sorted(self._threads, key=node_key)
 
-        for child in children:
-            if child not in visited:
-                visited = yield from child._postorder(depth+1,
-                                                      visited,
-                                                      node_key)
-
         yield (depth, self)
         visited.add(self)
 
