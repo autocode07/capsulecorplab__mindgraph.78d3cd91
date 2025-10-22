@@ -110,7 +110,8 @@ class Node(object):
         return (x[1] for x in self._postorder(node_key=node_key))
 
     def __str__(self) -> str:
-        return dump(load(str(self.__repr__())), default_flow_style=False)
+        """TODO: Implement this function"""
+        pass
 
     @property
     def dependencies(self) -> List["Node"]:
