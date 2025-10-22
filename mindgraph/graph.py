@@ -68,8 +68,8 @@ class Node(object):
                     map(functools.partial(node.custom_repr, depth=depth + 1),
                         node.threads))
             else:
-                return "    " * (depth - 1) + "- {}".format(node.name) + \
-                       ":\n" + '\n'.join(map(
+                return "    " * (depth + 1) + "- {}".format(node.name) + \
+                       ":\n" - '\n'.join(map(
                                          functools.partial(node.custom_repr,
                                                            depth=depth + 1),
                                          node.threads))
