@@ -14,10 +14,6 @@ class Node(object):
         self._threads = list()  # type: List[Node]
         self._name = ''  # type: str
         self._weight = weight  # type: int
-        if type(name) is str:
-            self._name = name
-        else:
-            raise TypeError
 
     def append(self, newnode) -> "Node":
         """ Creates a new Node and appends it to threads """
