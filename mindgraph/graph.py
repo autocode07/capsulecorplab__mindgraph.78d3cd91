@@ -9,15 +9,12 @@ from yaml import dump, load
 class Node(object):
     """node class"""
 
-    def __init__(self, name: str = '', weight: int = 1) -> None:
-        self._dependencies = list()  # type: List[Node]
-        self._threads = list()  # type: List[Node]
-        self._name = ''  # type: str
-        self._weight = weight  # type: int
-        if type(name) is str:
-            self._name = name
-        else:
-            raise TypeError
+    def __init__(self, name: str='', weight: int=1) ->None:
+        """TODO: Implement this function"""
+        self._name = name
+        self._weight = weight
+        self._threads = []
+        self._dependencies = []
 
     def append(self, newnode) -> "Node":
         """ Creates a new Node and appends it to threads """
