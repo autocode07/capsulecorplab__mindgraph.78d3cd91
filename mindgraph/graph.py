@@ -40,10 +40,10 @@ class Node(object):
         else:
             raise TypeError
 
-    def blocking(self, node: "Node") -> None:
-        """ Adds this Node to another node's dependencies list """
+    def blockedby(self, node: "Node") -> None:
+        """ Adds a Node to the dependenceis list """
         if type(node) is Node:
-            node._dependencies.append(self)
+            self._dependencies.append(node)
             return None
         else:
             raise TypeError
